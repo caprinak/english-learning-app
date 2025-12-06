@@ -1,0 +1,38 @@
+[
+    {
+        "id": "qz-1",
+        "question": "Which word is a synonym for 'Happy'?",
+        "options": [
+            "Sad",
+            "Joyful",
+            "Angry",
+            "Tired"
+        ],
+        "correctAnswer": "Joyful",
+        "type": "MULTIPLE_CHOICE"
+    },
+    {
+        "id": "qz-2",
+        "question": "Complete the sentence: She ____ to the store yesterday.",
+        "options": [
+            "go",
+            "gone",
+            "went",
+            "going"
+        ],
+        "correctAnswer": "went",
+        "type": "MULTIPLE_CHOICE"
+    },
+    {
+        "id": "qz-3",
+        "question": "What is the past participle of 'write'?",
+        "options": [
+            "wrote",
+            "writed",
+            "written",
+            "writing"
+        ],
+        "correctAnswer": "written",
+        "type": "MULTIPLE_CHOICE"
+    }
+]

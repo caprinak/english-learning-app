@@ -1,0 +1,31 @@
+<div class="quiz-container">
+    <div class="quiz-card" *ngIf="!showResult && quizzes.length > 0">
+        <div class="progress">
+            Question {{ currentIndex + 1 }} of {{ quizzes.length }}
+        </div>
+
+        <h2>{{ quizzes[currentIndex].question }}</h2>
+
+        <mat-radio-group class="options-group" [(ngModel)]="selectedAnswer">
+            <mat-radio-button class="option" *ngFor="let option of quizzes[currentIndex].options" [value]="option">
+                {{ option }}
+            </mat-radio-button>
+        </mat-radio-group>
+
+        <div class="actions">
+            <button mat-raised-button color="primary" [disabled]="!selectedAnswer" (click)="submitAnswer()">
+                {{ currentIndex === quizzes.length - 1 ? 'Finish' : 'Next' }}
+            </button>
+        </div>
+    </div>
+
+    <div class="result-card" *ngIf="showResult">
+        <div class="score-circle">
+            <span class="score">{{ score }}</span>
+            <span class="total">/ {{ quizzes.length }}</span>
+        </div>
+        <h2>Quiz Completed!</h2>
+        <p>{{ score === quizzes.length ? 'Perfect Score!' : 'Keep practicing!' }}</p>
+        <button mat-stroked-button color="accent" (click)="restart()">Try Again</button>
+    </div>
+</div>

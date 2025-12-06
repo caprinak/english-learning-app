@@ -1,0 +1,108 @@
+.lesson-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    color: #f8fafc;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+    overflow: hidden;
+    height: 100%;
+
+    &:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        border-color: rgba(59, 130, 246, 0.3);
+    }
+}
+
+.card-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+
+    img {
+        transition: transform 0.5s ease;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .play-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(15, 23, 42, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+
+        mat-icon {
+            font-size: 64px;
+            height: 64px;
+            width: 64px;
+            color: #fff;
+            transform: scale(0.8);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+    }
+
+    &:hover {
+        img {
+            transform: scale(1.1);
+        }
+
+        .play-overlay {
+            opacity: 1;
+
+            mat-icon {
+                transform: scale(1);
+            }
+        }
+    }
+}
+
+mat-card-title {
+    color: #fff;
+    font-family: 'Outfit', sans-serif;
+    margin-bottom: 8px;
+}
+
+mat-card-subtitle {
+    color: #3b82f6;
+    font-weight: 500;
+}
+
+mat-card-content {
+    margin-top: 16px;
+
+    p {
+        color: #94a3b8;
+        line-height: 1.6;
+    }
+
+    .objectives {
+        list-style: none;
+        padding: 0;
+        margin-top: 12px;
+
+        li {
+            position: relative;
+            padding-left: 20px;
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+
+            &::before {
+                content: '•';
+                color: #8b5cf6;
+                position: absolute;
+                left: 0;
+                font-weight: bold;
+            }
+        }
+    }
+}

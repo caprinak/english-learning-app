@@ -1,0 +1,15 @@
+<div class="page-container">
+    <div class="header">
+        <h1>{{ category }} Lessons</h1>
+        <p>Master your skills with our curated content.</p>
+    </div>
+
+    <div class="lesson-grid">
+        <app-lesson-card *ngFor="let lesson of lessons" [lesson]="lesson" (play)="openVideo($event)">
+        </app-lesson-card>
+    </div>
+
+    <div *ngIf="lessons.length === 0" class="empty-state">
+        <p>No lessons found for this category yet.</p>
+    </div>
+</div>

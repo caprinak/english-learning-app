@@ -1,0 +1,14 @@
+[
+    {
+        "id": "sat-1",
+        "title": "SAT Math: Heart of Algebra",
+        "category": "SAT",
+        "description": "Core algebra concepts: linear equations, inequalities, and functions.",
+        "imageUrl": "assets/images/sat-1.jpg",
+        "youtubeId": "exampleId4",
+        "objectives": [
+            "Solving linear equations",
+            "Graphing lines"
+        ]
+    }
+]

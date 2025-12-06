@@ -1,0 +1,25 @@
+<div class="flashcard-container" *ngIf="flashcards.length > 0">
+    <h2>Vocabulary Flashcards</h2>
+
+    <div class="scene">
+        <div class="card" [class.is-flipped]="isFlipped" (click)="flip()">
+            <div class="card__face card__face--front">
+                {{ flashcards[currentIndex].front }}
+                <span class="hint">Click to flip</span>
+            </div>
+            <div class="card__face card__face--back">
+                {{ flashcards[currentIndex].back }}
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button mat-icon-button (click)="prev()" [disabled]="currentIndex === 0">
+            <mat-icon>arrow_back</mat-icon>
+        </button>
+        <span class="counter">{{ currentIndex + 1 }} / {{ flashcards.length }}</span>
+        <button mat-icon-button (click)="next()" [disabled]="currentIndex === flashcards.length - 1">
+            <mat-icon>arrow_forward</mat-icon>
+        </button>
+    </div>
+</div>

@@ -1,0 +1,26 @@
+<div class="speaking-container">
+    <h2>Speaking Practice</h2>
+    <div class="practice-card">
+        <p class="instruction">Read the sentence aloud:</p>
+        <p class="target-sentence">"{{ targetSentence }}"</p>
+
+        <div class="mic-wrapper" [class.listening]="isListening">
+            <button mat-fab color="warn" (click)="toggleListening()">
+                <mat-icon>mic</mat-icon>
+            </button>
+            <div class="ripple" *ngIf="isListening"></div>
+        </div>
+
+        <p class="status">{{ isListening ? 'Listening...' : 'Tap mic to start' }}</p>
+
+        <div class="result" *ngIf="transcript">
+            <h3>You said:</h3>
+            <p class="transcript">"{{ transcript }}"</p>
+
+            <div class="score-bar">
+                <div class="fill" [style.width.%]="matchPercentage" [class.high]="matchPercentage > 80"></div>
+            </div>
+            <p class="percentage">{{ matchPercentage }}% Accuracy</p>
+        </div>
+    </div>
+</div>

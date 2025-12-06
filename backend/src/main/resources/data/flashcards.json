@@ -1,0 +1,32 @@
+[
+    {
+        "id": "fc-1",
+        "front": "Ephemeral",
+        "back": "Lasting for a very short time.",
+        "category": "Vocabulary"
+    },
+    {
+        "id": "fc-2",
+        "front": "Serendipity",
+        "back": "The occurrence of events by chance in a happy or beneficial way.",
+        "category": "Vocabulary"
+    },
+    {
+        "id": "fc-3",
+        "front": "Ubiquitous",
+        "back": "Present, appearing, or found everywhere.",
+        "category": "Vocabulary"
+    },
+    {
+        "id": "fc-4",
+        "front": "Eloquent",
+        "back": "Fluent or persuasive in speaking or writing.",
+        "category": "Vocabulary"
+    },
+    {
+        "id": "fc-5",
+        "front": "Resilience",
+        "back": "The capacity to recover quickly from difficulties; toughness.",
+        "category": "Vocabulary"
+    }
+]

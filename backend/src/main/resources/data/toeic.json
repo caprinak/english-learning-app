@@ -1,0 +1,27 @@
+[
+    {
+        "id": "toeic-1",
+        "title": "TOEIC Listening Part 1: Photographs",
+        "category": "TOEIC",
+        "description": "Learn how to analyze photographs and predict potential descriptions. Focus on subject-verb-object structures.",
+        "imageUrl": "assets/images/toeic-1.jpg",
+        "youtubeId": "J2q3I3j5l5g",
+        "objectives": [
+            "Analyze visual details",
+            "Identify active vs passive voice",
+            "Eliminate wrong answers"
+        ]
+    },
+    {
+        "id": "toeic-2",
+        "title": "TOEIC Reading Part 5: Incomplete Sentences",
+        "category": "TOEIC",
+        "description": "Master grammar and vocabulary questions. Rapidly identify parts of speech and sentence completion.",
+        "imageUrl": "assets/images/toeic-2.jpg",
+        "youtubeId": "exampleId2",
+        "objectives": [
+            "Grammar rules",
+            "Vocabulary in context"
+        ]
+    }
+]

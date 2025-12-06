@@ -1,0 +1,94 @@
+.speaking-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    min-height: 80vh;
+    color: #fff;
+}
+
+.practice-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.target-sentence {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 20px 0 40px;
+    color: #fff;
+    font-family: 'Outfit', sans-serif;
+}
+
+.mic-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+
+    .ripple {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border: 2px solid #f44336;
+        animation: ripple 1.5s infinite;
+    }
+}
+
+@keyframes ripple {
+    0% {
+        width: 60px;
+        height: 60px;
+        opacity: 1;
+    }
+
+    100% {
+        width: 100px;
+        height: 100px;
+        opacity: 0;
+    }
+}
+
+.status {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.result {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+
+    .transcript {
+        font-size: 1.1rem;
+        color: #cbd5e1;
+        font-style: italic;
+        margin-bottom: 20px;
+    }
+}
+
+.score-bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+
+    .fill {
+        height: 100%;
+        background: #fbbf24;
+        transition: width 0.5s ease;
+
+        &.high {
+            background: #4ade80;
+        }
+    }
+}

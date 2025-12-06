@@ -1,0 +1,14 @@
+[
+    {
+        "id": "comm-1",
+        "title": "Business Greetings and Introductions",
+        "category": "COMMUNICATION",
+        "description": "Standard professional greetings and how to introduce yourself and others in a business setting.",
+        "imageUrl": "assets/images/comm-1.jpg",
+        "youtubeId": "exampleId3",
+        "objectives": [
+            "Formal vs Informal",
+            "Handshakes and body language"
+        ]
+    }
+]

@@ -1,0 +1,17 @@
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+
+# Java / Spring Boot
+backend/target/
+backend/help.md
+backend/.mvn/wrapper/maven-wrapper.properties
+backend/**/*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.log
